@@ -1,0 +1,67 @@
+.searchBox {
+  width: 1140px;
+  height: 68px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 28px;
+  border-radius: 16px;
+  border: 1px solid rgba(228, 228, 228, 1);
+  background: rgba(255, 255, 255, 1);
+  display: flex;
+  align-items: center;
+  padding: 0 30px;
+}
+.searchButton {
+  padding: 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.searchButton img {
+  width: 20px;
+  height: 20px;
+  margin-top: 10px;
+}
+.searchboxSearch {
+  display: flex;
+  align-items: center;
+}
+
+.searchInput {
+  width: 600px;
+  border: none;
+  padding: 18px 8px;
+  font-family: Kalameh-Regular;
+  font-weight: 400;
+  font-size: 16px;
+  color: rgba(0, 0, 0, 0.6);
+}
+.searchInput:focus {
+  outline: none;
+}
+.manager {
+  display: flex;
+  align-items: center;
+  width: 148px;
+  border-right: 1px solid rgba(228, 228, 228, 1);
+  padding: 3px 20px 2px 0;
+}
+.manager img {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 1px solid rgba(228, 228, 228, 1);
+}
+
+.titleManager {
+  font-family: Kalameh-Light;
+  margin-right: 12px;
+  line-height: 14px;
+  margin-bottom: 10px;
+}
+.titleManager p:nth-child(1) {
+  font-size: 14px;
+}

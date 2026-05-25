@@ -49,7 +49,7 @@ function LoginFrom() {
 
         toast.success("کاربر با موفقیت وارد شد");
 
-        setCookie(`token=${response.token}; max-age=${24 * 60 * 60} ;path=/`);
+        // setCookie(`token=${response.token}; max-age=${24 * 60 * 60} ;path=/`);
         router.push("/admin-panel")
     };
 
