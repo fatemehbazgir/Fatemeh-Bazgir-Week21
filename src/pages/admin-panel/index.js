@@ -8,14 +8,16 @@ import api from '@/configs/api';
 
 import styles from '@/styles/AdminPanel.module.css'
 import Search from "@/components/Search";
-import AddProduct from "@/pages/admin-panel/AddProducts";
 import EditProduct from "@/components/EditProduct";
 import DeleteProduct from "@/components/DeleteProduct";
+import AddProduct from "@/components/AddProduct";
 import Pagination from "@/components/Pagination";
 import { getCookies } from "cookies-next";
 import { useProducts } from "@/context/ProductsContext";
+import { useRouter } from "next/router";
 
 function ProductsList() {
+    const router=useRouter()
     const [allProducts, setAllProducts] = useProducts();
     const [isLoading, setIsLoading] = useState(true);
     const [page, setPage] = useState(1);
@@ -50,6 +52,7 @@ function ProductsList() {
 
     const addProductHandler = () => {
         setAddProduct(true);
+       
     };
     const editButtonHandler = () => {
         setEditProduct(true);

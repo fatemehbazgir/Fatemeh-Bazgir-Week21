@@ -8,3 +8,44 @@ input[type="number"]::-webkit-outer-spin-button {
   -webkit-appearance: none;
   margin: 0;
 }
+body {
+  background-color: rgba(247, 248, 248, 1);
+}
+
+@font-face {
+  font-family: Kalameh-Black;
+  src: url("../fonts/Kalameh\(FaNum\)-Black.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: Kalameh-Bold;
+  src: url("../fonts/Kalameh\(FaNum\)-Bold.ttf") format("truetype");
+}
+@font-face {
+  font-family: Kalameh-ExtraBold;
+  src: url("../fonts/Kalameh\(FaNum\)-ExtraBold.ttf") format("truetype");
+}
+@font-face {
+  font-family: Kalameh-ExtraLight;
+  src: url("../fonts/Kalameh\(FaNum\)-ExtraLight.ttf") format("truetype");
+}
+@font-face {
+  font-family: Kalameh-Light;
+  src: url("../fonts/Kalameh\(FaNum\)-Light.ttf") format("truetype");
+}
+@font-face {
+  font-family: Kalameh-Medium;
+  src: url("../fonts/Kalameh\(FaNum\)-Medium.ttf") format("truetype");
+}
+@font-face {
+  font-family: Kalameh-Regular;
+  src: url("../fonts/Kalameh\(FaNum\)-Regular.ttf") format("truetype");
+}
+@font-face {
+  font-family: Kalameh-SemiBold;
+  src: url("../fonts/Kalameh\(FaNum\)-SemiBold.ttf") format("truetype");
+}
+@font-face {
+  font-family: Kalameh-Thin;
+  src: url("../fonts/Kalameh\(FaNum\)-Thin.ttf") format("truetype");
+}
